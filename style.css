@@ -33,5 +33,8 @@ footer{position:fixed;left:0;right:0;bottom:0;display:flex;align-items:flex-end;
 #stick{position:relative;width:112px;height:112px;border-radius:50%;background:var(--slab);border:2px solid var(--line);touch-action:none}#stick i{position:absolute;left:32px;top:32px;width:44px;height:44px;border-radius:50%;background:#fff;pointer-events:none}
 #msg{position:fixed;left:50%;top:45%;transform:translate(-50%,-50%);background:var(--slab);padding:12px 18px;border-radius:12px;max-width:80%;text-align:center}
 body.plan #where,body.plan #mini,body.plan #spots,body.model #mini,body.model #where{display:none}
+#load{position:fixed;inset:0;z-index:9;background:#1d2022;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:24px;text-align:center}#load h2{margin:6px 0 0;font-size:26px}
+#load div{width:min(320px,80vw);height:8px;border-radius:4px;background:#3a3f42;overflow:hidden}#load div i{display:block;height:100%;width:0;background:var(--brick);transition:width .2s}
+#sharp{position:fixed;top:calc(max(10px,env(safe-area-inset-top,0px)) + 90px);left:var(--g);font-size:14px;text-shadow:0 0 4px #000,0 1px 3px #000;pointer-events:none}body:not(.walk) #sharp{display:none}
 @media(max-width:620px){nav button,#about,#sub button{padding:0 11px;font-size:15px}#about{padding:0 12px}footer{flex-wrap:wrap}#bar{flex:1 0 100%}#mini{width:104px;height:104px}#where{font-size:20px}.long{display:none}#pad{bottom:calc(126px + env(safe-area-inset-bottom,0px))}}
 @media(max-height:480px){#mini{width:92px;height:92px}#info{max-height:calc(100% - 76px)}#pad{bottom:12px}}
