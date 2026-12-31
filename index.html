@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>House options tour</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><meta name="theme-color" content="#1d2022">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M3 16 16 5l13 11v12H3z' fill='%23b4532f'/></svg>">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<canvas id="view" tabindex="0" aria-label="House view. Drag to look around."></canvas>
+<div id="spots"></div>
+<section id="plan" hidden><div id="sheet"><div id="paper"><img id="paperimg" alt=""><div id="dots"></div></div></div>
+  <div id="zoom"><button data-z="1.4" aria-label="Zoom in">+</button><button data-z=".714" aria-label="Zoom out">−</button></div></section>
+<header>
+  <nav id="versions" aria-label="Version of the house"></nav>
+  <button id="about" aria-expanded="false" aria-controls="info">About</button>
+</header>
+<aside id="info" hidden><h1></h1><p></p><ul></ul><small>Concept images, not to survey. Furniture and finishes are for scale.</small><button id="closeinfo">Close</button></aside>
+<div id="where" role="status"></div>
+<div id="pad" hidden><div id="stick" aria-label="Drag to move"><i></i></div><div><button data-up="1">Up</button><button data-up="-1">Down</button></div></div>
+<footer>
+  <button id="mini" aria-label="Open the map"><img alt=""><i></i></button>
+  <div id="bar"><div id="sub"></div>
+  <nav id="modes" aria-label="View"><button data-mode="walk">Walk through</button><button data-mode="model">3D model</button><button data-mode="plan">Floor plan</button></nav></div>
+</footer>
+<div id="msg" hidden></div>
+<noscript>This tour needs JavaScript.</noscript>
+<script type="module" src="app.js"></script>
+</body></html>
