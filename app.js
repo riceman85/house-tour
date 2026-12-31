@@ -73,7 +73,7 @@ function spots() {
         const dx = q.p[0] - s.p[0], dy = q.p[1] - s.p[1], d = Math.hypot(dx, dy), far = Math.abs(q.floor - s.floor) > 2 || here === 'above', k = far ? 1 : Math.min(1, 3.4 / d);
         at = v3(s.p[0] + dx * k, s.p[1] + dy * k, far ? q.floor + (id === 'above' ? 3 : .3) : s.floor + (q.floor - s.floor) * k); }
       const b = el('button', {className: 'spot', onclick: () => go(id, false).then(() => {})}); b.innerHTML = '<svg viewBox="0 0 52 34" aria-hidden="true"><path d="M26 3 49 25l-7 6-16-14L10 31l-7-6z" fill="#fff"/></svg>'; b.append(el('span', {textContent: q.name}));
-      b.onclick = () => { const a = Math.atan2(q.p[0] - s.p[0], q.p[1] - s.p[1]); if (!via) { yaw = a; pitch = Math.max(-.25, Math.min(.1, pitch)); go(id, near(id).length < 3); } else go(id); };
+      b.onclick = () => { const a = Math.atan2(q.p[0] - s.p[0], q.p[1] - s.p[1]); if (!via) { yaw = a; pitch = Math.max(-.25, Math.min(.1, pitch)); go(id, !/^(entry|dining|hall|lowhall|nook|porch|street|drive|deck|garden)$/.test(id)); } else go(id); };
       box.append(b); pins.push([b, at]); }
   } else if (!fly) for (const [id, q] of Object.entries(tour.points)) {
     const outdoors = /^(street|drive|deck|garden|balcony|porch|above)$/.test(id); if (cut === 'whole' ? !outdoors : q.level !== cut || /^(street|above)$/.test(id)) continue;
